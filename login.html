@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login — DMZ SST</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="topnav">
+  <span class="brand">DMZ SST — Protótipo</span>
+  <div style="display:flex; gap:18px;">
+    <a href="index.html">Visão geral</a>
+    <a href="recuperar-senha.html">Recuperar senha →</a>
+  </div>
+</div>
+<div class="page">
+  <p class="eyebrow">PROTÓTIPO — PARTE 1</p>
+  <h1 class="title">Tela de Login</h1>
+
+  <div style="position:relative; display:flex; border-radius:20px; overflow:visible; box-shadow:0 8px 28px rgba(15,27,45,0.12); background:#FFFFFF; margin-top:36px;">
+
+    <div style="flex:1; background:#0C2C66; color:#FFFFFF; padding:56px 48px; display:flex; flex-direction:column; gap:28px; border-radius:20px 0 0 20px; position:relative;">
+      <div>
+        <p style="font-size:22px; font-weight:700; margin:0;">DMZ SST</p>
+        <p style="font-size:14px; color:#AFC8F7; margin:6px 0 0 0;">Gestão de Segurança e Saúde do Trabalho</p>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:14px; margin-top:12px; position:relative;">
+        <div style="display:flex; align-items:center; gap:12px;">
+          <div style="width:8px; height:8px; border-radius:50%; background:#AFC8F7;"></div>
+          <p style="font-size:14px; color:#E4ECFB; margin:0;">Cadastro de empresas e funcionários</p>
+        </div>
+        <div style="display:flex; align-items:center; gap:12px; position:relative;">
+          <div style="width:8px; height:8px; border-radius:50%; background:#AFC8F7;"></div>
+          <p style="font-size:14px; color:#E4ECFB; margin:0;">Transmissão de eventos ao e-Social</p>
+          <div class="marker" style="top:-10px; left:-6px;">5</div>
+        </div>
+        <div style="display:flex; align-items:center; gap:12px;">
+          <div style="width:8px; height:8px; border-radius:50%; background:#AFC8F7;"></div>
+          <p style="font-size:14px; color:#E4ECFB; margin:0;">Mensageria própria integrada ao WhatsApp</p>
+        </div>
+      </div>
+    </div>
+
+    <div style="flex:1; padding:56px 48px; display:flex; flex-direction:column; gap:22px;">
+      <div>
+        <h2 style="font-size:24px; color:#0F1B2D; margin:0;">Acessar a plataforma</h2>
+        <p style="font-size:14px; color:#4C5A74; margin:6px 0 0 0;">Entre com seu e-mail corporativo e senha.</p>
+      </div>
+
+      <div style="display:flex; flex-direction:column; gap:6px; position:relative;">
+        <label for="email" style="font-size:13px; font-weight:600; color:#0F1B2D;">E-mail</label>
+        <input id="email" type="email" placeholder="voce@dmzassessoria.com.br" style="padding:12px 14px; border-radius:10px; border:1px solid #DCE5F2; font-size:14px;">
+        <div class="marker" style="top:-10px; left:140px;">1</div>
+      </div>
+
+      <div style="display:flex; flex-direction:column; gap:6px; position:relative;">
+        <label for="senha" style="font-size:13px; font-weight:600; color:#0F1B2D;">Senha</label>
+        <input id="senha" type="password" placeholder="••••••••" style="padding:12px 14px; border-radius:10px; border:1px solid #DCE5F2; font-size:14px;">
+        <div class="marker" style="top:-10px; left:90px;">2</div>
+      </div>
+
+      <div style="display:flex; justify-content:flex-end; position:relative;">
+        <a href="recuperar-senha.html" style="font-size:13px; font-weight:600;">Esqueci minha senha</a>
+        <div class="marker" style="top:-10px; right:-10px;">3</div>
+      </div>
+
+      <div style="position:relative; margin-top:8px;">
+        <button style="width:100%; padding:14px; border:none; border-radius:10px; background:#1657D1; color:#FFFFFF; font-size:15px; font-weight:700; cursor:pointer;">Entrar</button>
+        <div class="marker" style="top:-10px; right:-10px;">4</div>
+      </div>
+    </div>
+  </div>
+
+  <div style="margin-top:36px;">
+    <h3 style="font-size:16px; color:#0F1B2D; margin:0 0 14px 0;">Especificações complementares</h3>
+    <div class="notes-wrap">
+      <div class="note" style="background:#EDE6FA;"><p class="note-title" style="color:#5B3A96;">1 · Interação</p><p class="note-body" style="color:#5B3A96;">O campo de e-mail aceita apenas o domínio corporativo cadastrado para a conta da DMZ; validação em tempo real ao sair do campo.</p></div>
+      <div class="note" style="background:#EDE6FA;"><p class="note-title" style="color:#5B3A96;">2 · Interação</p><p class="note-body" style="color:#5B3A96;">O campo de senha tem alternância de visibilidade (ícone de olho) e bloqueio temporário após 5 tentativas incorretas.</p></div>
+      <div class="note" style="background:#FDEFD3;"><p class="note-title" style="color:#8A6413;">3 · Regra de negócio</p><p class="note-body" style="color:#8A6413;">"Esqueci minha senha" leva à tela de recuperação por e-mail; o link enviado expira em 30 minutos.</p></div>
+      <div class="note" style="background:#FDEFD3;"><p class="note-title" style="color:#8A6413;">4 · Regra de negócio</p><p class="note-body" style="color:#8A6413;">"Entrar" só fica habilitado com e-mail válido e senha preenchida; 3 falhas consecutivas exigem confirmação adicional.</p></div>
+      <div class="note" style="background:#EDE6FA;"><p class="note-title" style="color:#5B3A96;">5 · Interação</p><p class="note-body" style="color:#5B3A96;">O painel esquerdo é informativo e muda sutilmente a cada visita, destacando um módulo diferente da plataforma.</p></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

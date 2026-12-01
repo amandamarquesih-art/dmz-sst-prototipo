@@ -1,0 +1,27 @@
+* { box-sizing: border-box; }
+body { margin:0; font-family: Inter, system-ui, -apple-system, sans-serif; background:#F2F6FC; color:#0F1B2D; }
+a { color:#1657D1; text-decoration:none; }
+a:hover { color:#0C2C66; text-decoration:underline; }
+.topnav { position:sticky; top:0; z-index:20; background:#0F1B2D; color:#FFFFFF; padding:14px 48px; display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+.topnav .brand { font-weight:700; font-size:15px; }
+.topnav a { color:#AFC8F7; font-size:13px; font-weight:600; }
+.topnav a:hover { color:#FFFFFF; }
+.page { max-width:1440px; margin:0 auto; padding:48px; }
+.eyebrow { font-size:12px; font-weight:700; letter-spacing:0.08em; color:#1657D1; margin:0; }
+h1.title { font-size:28px; color:#0F1B2D; margin:6px 0 0 0; }
+.marker{position:absolute; width:26px; height:26px; border-radius:50%; background:#1657D1; color:#FFFFFF; font-weight:700; font-size:13px; display:flex; align-items:center; justify-content:center; box-shadow:0 0 0 3px #FFFFFF, 0 2px 6px rgba(15,27,45,0.25); z-index:5;}
+.note{border-radius:10px; padding:14px 16px; width:260px; box-sizing:border-box;}
+.note-title{font-size:11px; font-weight:700; margin:0 0 6px 0; text-transform:uppercase; letter-spacing:0.04em;}
+.note-body{font-size:13px; line-height:1.45; margin:0;}
+.notes-wrap{display:flex; flex-wrap:wrap; gap:14px;}
+.tab{font-size:13px; font-weight:600; padding:10px 16px; border-radius:8px 8px 0 0;}
+.field label{font-size:12px; font-weight:600; color:#0F1B2D; display:block; margin-bottom:5px;}
+.field input{width:100%; box-sizing:border-box; padding:10px 12px; border-radius:8px; border:1px solid #DCE5F2; font-size:13px;}
+.chip{display:inline-flex; align-items:center; gap:6px; padding:6px 12px; border-radius:999px; background:#E4ECFB; color:#0C2C66; font-size:12px; font-weight:600;}
+th{text-align:left; font-size:12px; color:#4C5A74; padding:10px 14px; border-bottom:1px solid #DCE5F2;}
+td{font-size:13px; color:#0F1B2D; padding:12px 14px; border-bottom:1px solid #DCE5F2;}
+.navitem{display:flex; align-items:center; gap:10px; padding:10px 14px; border-radius:8px; font-size:14px;}
+.pill{display:inline-block; padding:4px 10px; border-radius:999px; font-size:11px; font-weight:700;}
+.sectionbar{position:sticky; top:53px; z-index:10; background:#0F1B2D; color:#FFFFFF; padding:14px 48px; display:flex; align-items:center; gap:14px;}
+.sectionbar .step{font-size:11px; font-weight:700; letter-spacing:0.06em; color:#AFC8F7; text-transform:uppercase;}
+.sectionbar .title{font-size:15px; font-weight:700;}

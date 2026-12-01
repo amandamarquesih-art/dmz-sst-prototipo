@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Financeiro — DMZ SST</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="topnav">
+  <span class="brand">DMZ SST — Protótipo</span>
+  <div style="display:flex; gap:18px;">
+    <a href="index.html">Visão geral</a>
+    <a href="cadastro-funcionarios.html">← Cadastro de Funcionários</a>
+    <a href="relatorios.html">Relatórios →</a>
+  </div>
+</div>
+<div class="page">
+  <p class="eyebrow">PROTÓTIPO — PARTE 3</p>
+  <h1 class="title">Financeiro</h1>
+
+  <div style="display:flex; gap:24px; flex-wrap:wrap; margin-top:28px;">
+
+    <div style="width:220px; background:#0F1B2D; border-radius:16px; padding:24px 16px; display:flex; flex-direction:column; gap:6px; flex-shrink:0;">
+      <p style="font-size:16px; font-weight:700; color:#FFFFFF; margin:0 0 14px 10px;">DMZ SST</p>
+      <div class="navitem" style="color:#AFC8F7;">Home</div>
+      <div class="navitem" style="color:#AFC8F7;">Empresas</div>
+      <div class="navitem" style="color:#AFC8F7;">Funcionários</div>
+      <div class="navitem" style="background:#1657D1; color:#FFFFFF; font-weight:600;">Financeiro</div>
+      <div class="navitem" style="color:#AFC8F7;">Relatórios</div>
+      <div class="navitem" style="color:#AFC8F7;">Mensagens</div>
+    </div>
+
+    <div style="flex:1; min-width:620px; display:flex; flex-direction:column; gap:22px;">
+
+      <div style="display:flex; gap:18px; flex-wrap:wrap;">
+        <div style="flex:1; min-width:220px; background:#FFFFFF; border-radius:14px; padding:20px 22px; border:1px solid #DCE5F2;">
+          <p style="font-size:13px; color:#4C5A74; margin:0;">Faturamento no mês</p>
+          <p style="font-size:30px; font-weight:700; color:#0F1B2D; margin:6px 0 0 0;">R$ 48.600</p>
+        </div>
+        <div style="position:relative; flex:1; min-width:220px; background:#FFFFFF; border-radius:14px; padding:20px 22px; border:1px solid #DCE5F2;">
+          <p style="font-size:13px; color:#4C5A74; margin:0;">Contratos inadimplentes</p>
+          <p style="font-size:30px; font-weight:700; color:#B9841F; margin:6px 0 0 0;">3</p>
+          <div class="marker" style="top:-10px; right:-10px;">1</div>
+        </div>
+        <div style="flex:1; min-width:220px; background:#FFFFFF; border-radius:14px; padding:20px 22px; border:1px solid #DCE5F2;">
+          <p style="font-size:13px; color:#4C5A74; margin:0;">Próximos vencimentos (7 dias)</p>
+          <p style="font-size:30px; font-weight:700; color:#2F8F5B; margin:6px 0 0 0;">12</p>
+        </div>
+      </div>
+
+      <div style="background:#FFFFFF; border:1px solid #DCE5F2; border-radius:14px; padding:24px; display:flex; flex-direction:column; gap:16px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; position:relative;">
+          <p style="font-size:15px; font-weight:700; color:#0F1B2D; margin:0;">Contratos</p>
+          <button style="padding:10px 16px; border-radius:8px; border:none; background:#1657D1; color:#FFFFFF; font-size:13px; font-weight:700; cursor:pointer;">+ Novo contrato</button>
+        </div>
+        <table style="width:100%; border-collapse:collapse;">
+          <thead>
+            <tr><th>Contrato</th><th>Empresa</th><th>Valor mensal</th><th>Vencimento</th><th>Status</th></tr>
+          </thead>
+          <tbody>
+            <tr style="position:relative;">
+              <td>CTR-0001</td><td>Metalúrgica Horizonte Ltda.</td><td>R$ 1.800,00</td><td>05/12/2026</td>
+              <td><span style="padding:4px 10px; border-radius:999px; background:#E3F3EA; color:#2F8F5B; font-size:11px; font-weight:700;">Em dia</span></td>
+              <div class="marker" style="top:6px; left:-14px;">2</div>
+            </tr>
+            <tr style="position:relative;">
+              <td>CTR-0014</td><td>Comércio Vale Verde ME</td><td>R$ 950,00</td><td>28/11/2026</td>
+              <td><span style="padding:4px 10px; border-radius:999px; background:#FBEFD9; color:#B9841F; font-size:11px; font-weight:700;">Atrasado 3d</span></td>
+              <div class="marker" style="top:6px; left:-14px;">3</div>
+            </tr>
+            <tr>
+              <td>CTR-0022</td><td>Transportes Rio Grande S/A</td><td>R$ 2.400,00</td><td>10/12/2026</td>
+              <td><span style="padding:4px 10px; border-radius:999px; background:#E3F3EA; color:#2F8F5B; font-size:11px; font-weight:700;">Em dia</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="position:relative; background:#FFFFFF; border:1px solid #DCE5F2; border-radius:14px; padding:24px; display:flex; flex-direction:column; gap:12px;">
+        <p style="font-size:15px; font-weight:700; color:#0F1B2D; margin:0;">Bloqueio por inadimplência</p>
+        <p style="font-size:13px; color:#4C5A74; margin:0; line-height:1.5;">Contratos com mais de 10 dias de atraso bloqueiam automaticamente novos agendamentos de exames até a regularização do pagamento.</p>
+        <div class="marker" style="top:-10px; right:-10px;">4</div>
+      </div>
+
+    </div>
+  </div>
+
+  <div style="margin-top:36px;">
+    <h3 style="font-size:16px; color:#0F1B2D; margin:0 0 14px 0;">Especificações complementares</h3>
+    <div class="notes-wrap">
+      <div class="note" style="background:#EDE6FA;"><p class="note-title" style="color:#5B3A96;">1 · Interação</p><p class="note-body" style="color:#5B3A96;">Clicar no KPI "Contratos inadimplentes" filtra a lista de contratos abaixo apenas para os em atraso.</p></div>
+      <div class="note" style="background:#FDEFD3;"><p class="note-title" style="color:#8A6413;">2 · Regra de negócio</p><p class="note-body" style="color:#8A6413;">Status "Em dia" = pagamento quitado dentro do vencimento; recalculado diariamente.</p></div>
+      <div class="note" style="background:#FDEFD3;"><p class="note-title" style="color:#8A6413;">3 · Regra de negócio</p><p class="note-body" style="color:#8A6413;">"Atrasado Nd" mostra os dias corridos desde o vencimento; o selo muda de cor conforme a gravidade do atraso.</p></div>
+      <div class="note" style="background:#FDEFD3;"><p class="note-title" style="color:#8A6413;">4 · Regra de negócio</p><p class="note-body" style="color:#8A6413;">Acima de 10 dias de atraso, o sistema bloqueia novos agendamentos de exame para a empresa até a regularização.</p></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
